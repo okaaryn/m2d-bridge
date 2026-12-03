@@ -7,6 +7,8 @@ m2d bridge connects apple music on your iphone to your discord profile, showing 
 
 music information is sent through an ios shortcut to a python server, which handles updating your discord activity.
 
+also any issues report in discord.gg/aaryn
+
 ## features
 
 - apple music integration
