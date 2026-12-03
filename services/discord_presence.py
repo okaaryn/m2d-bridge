@@ -1,3 +1,4 @@
+# if you make this better do a pr
 import time
 from threading import Event
 
