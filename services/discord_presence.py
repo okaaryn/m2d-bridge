@@ -5,7 +5,7 @@ from pypresence import Presence
 
 from config import DISCORD_CLIENT_ID
 
-PRESENCE_UPDATE_INTERVAL_SECONDS = 1
+PRESENCE_UPDATE_INTERVAL_SECONDS = 2
 
 
 class DiscordPresence:
