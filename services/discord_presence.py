@@ -5,6 +5,8 @@ from pypresence import Presence
 
 from config import DISCORD_CLIENT_ID
 
+PRESENCE_UPDATE_INTERVAL_SECONDS = 1
+
 
 class DiscordPresence:
     def __init__(self):
@@ -120,4 +122,4 @@ def presence_worker(get_track, stop_event: Event):
         except Exception as error:
             print(f"[Presence] Error: {error}")
             presence.disconnect()
-        stop_event.wait(3)
+        stop_event.wait(PRESENCE_UPDATE_INTERVAL_SECONDS)
